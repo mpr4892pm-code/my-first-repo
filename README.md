@@ -1,7 +1,7 @@
 def digital_resume():
-    name = "Your Name"
-    bio = "Aspiring developer learning Python and Git."
-    skills = ["Python", "java", "Git"]
+    name = "Pranali"
+    bio = "beginner developer learning Python and Git."
+    skills = ["Python", "Java", "Git"]
 
     print("===== DIGITAL RESUME =====")
     print(f"Name: {name}\n")
